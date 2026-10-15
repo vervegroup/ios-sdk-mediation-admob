@@ -9,7 +9,7 @@
 #import "SMAAdMobSmaatoRewardedVideoAdapter.h"
 
 static NSString *const kSMAAdMobCustomEventInfoAdSpaceIdKey = @"adspaceId";
-static NSString *const kSMAAdMobSmaatoRewardedAdapterVersion = @"23.2.2.0";
+static NSString *const kSMAAdMobSmaatoRewardedAdapterVersion = @"23.2.3.0";
 
 @interface SMAAdMobSmaatoRewardedVideoAdapter () <SMARewardedInterstitialDelegate, GADMediationRewardedAd>
 @property (nonatomic, weak, nullable) id<GADMediationRewardedAdEventDelegate> delegate;
